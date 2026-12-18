@@ -745,8 +745,8 @@ export default function HomePage() {
                 <article className="slab-card">
                   <div className="slab-media">
                     <img
-                      src="/images/lajes/vigotas-protendidas.webp"
-                      alt="Ilustração de uma lajota cerâmica apoiada entre duas vigotas protendidas de concreto"
+                      src="/images/obras/obra-instalacao-vigotas.jpg"
+                      alt="Montagem da laje em obra, com vigotas de concreto apoiadas lado a lado sobre o escoramento"
                       loading="lazy"
                     />
                   </div>
