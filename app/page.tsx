@@ -40,7 +40,9 @@ import {
 } from "@/components/ui/select"
 import { Textarea } from "@/components/ui/textarea"
 
-const whatsappNumber = "5544998024618"
+const whatsappNumber = "5544998320510"
+const displayPhone = "(44) 99832-0510"
+const salesEmail = "vendas@ciolapremoldados.com.br"
 const whatsappLink = `https://wa.me/${whatsappNumber}`
 
 const heroStages = [
@@ -743,8 +745,8 @@ export default function HomePage() {
                 <article className="slab-card">
                   <div className="slab-media">
                     <img
-                      src="/images/lajes/laje-protendida.webp"
-                      alt="Laje protendida em instalação"
+                      src="/images/lajes/vigotas-protendidas.webp"
+                      alt="Ilustração de uma lajota cerâmica apoiada entre duas vigotas protendidas de concreto"
                       loading="lazy"
                     />
                   </div>
@@ -1175,13 +1177,13 @@ export default function HomePage() {
                 aberta com a equipe Ciola no WhatsApp.
               </p>
               <div className="quote-contact">
-                <a href="tel:+5544998024618">
+                <a href={`tel:+${whatsappNumber}`}>
                   <Phone aria-hidden="true" />
-                  <span><small>Telefone e WhatsApp</small>(44) 9 9802-4618</span>
+                  <span><small>Telefone e WhatsApp</small>{displayPhone}</span>
                 </a>
-                <a href="mailto:ciolavendas@gmail.com">
+                <a href={`mailto:${salesEmail}`}>
                   <Mail aria-hidden="true" />
-                  <span><small>E-mail comercial</small>ciolavendas@gmail.com</span>
+                  <span><small>E-mail comercial</small>{salesEmail}</span>
                 </a>
                 <div>
                   <MapPin aria-hidden="true" />
@@ -1317,8 +1319,8 @@ export default function HomePage() {
             </div>
             <div>
               <h3>Contato</h3>
-              <a href="tel:+5544998024618">(44) 9 9802-4618</a>
-              <a href="mailto:ciolavendas@gmail.com">ciolavendas@gmail.com</a>
+              <a href={`tel:+${whatsappNumber}`}>{displayPhone}</a>
+              <a href={`mailto:${salesEmail}`}>{salesEmail}</a>
               <span>Campo Mourão · Paraná</span>
             </div>
             <div>
